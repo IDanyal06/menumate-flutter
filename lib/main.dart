@@ -7,7 +7,7 @@ import 'providers/theme_provider.dart';
 import 'router/app_router.dart';
 import 'theme/app_theme.dart';
 
-// Entry point: every Flutter app starts from main().
+// Every Flutter app starts running from main().
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const MenuMateApp());
@@ -19,23 +19,35 @@ class MenuMateApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // MultiProvider shares our app data (menu, cart, theme) with all screens.
+    // Create providers here so all screens can share data.
+    final menuProvider = MenuProvider();
+    final cartProvider = CartProvider();
+    final themeProvider = ThemeProvider();
+
+    // Load saved theme right away.
+    themeProvider.loadTheme();
+
+    // Load menu JSON first, then restore the saved cart from the phone.
+    menuProvider.loadMenu().then((_) {
+      cartProvider.loadSavedCart(menuProvider.items);
+    });
+
     return MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => MenuProvider()..loadMenu()),
-        ChangeNotifierProvider(create: (_) => CartProvider()),
-        ChangeNotifierProvider(create: (_) => ThemeProvider()..loadTheme()),
+        ChangeNotifierProvider.value(value: menuProvider),
+        ChangeNotifierProvider.value(value: cartProvider),
+        ChangeNotifierProvider.value(value: themeProvider),
       ],
-      // Consumer rebuilds MaterialApp whenever dark/light mode changes.
+      // Consumer rebuilds the app when light/dark mode changes.
       child: Consumer<ThemeProvider>(
-        builder: (context, themeProvider, _) {
+        builder: (context, theme, _) {
           return MaterialApp.router(
             title: 'MenuMate',
             debugShowCheckedModeBanner: false,
             theme: AppTheme.lightTheme(),
             darkTheme: AppTheme.darkTheme(),
-            themeMode: themeProvider.themeMode,
-            routerConfig: appRouter, // go_router handles screen navigation.
+            themeMode: theme.themeMode,
+            routerConfig: appRouter, // Handles moving between screens.
           );
         },
       ),

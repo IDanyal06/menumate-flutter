@@ -24,7 +24,7 @@ class MenuMateApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => MenuProvider()..loadMenu()),
         ChangeNotifierProvider(create: (_) => CartProvider()),
-        ChangeNotifierProvider(create: (_) => ThemeProvider()),
+        ChangeNotifierProvider(create: (_) => ThemeProvider()..loadTheme()),
       ],
       // Consumer rebuilds MaterialApp whenever dark/light mode changes.
       child: Consumer<ThemeProvider>(

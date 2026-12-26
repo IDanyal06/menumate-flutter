@@ -1,0 +1,277 @@
+{
+  "categories": [
+    { "id": "all", "name": "All", "icon": "restaurant_menu" },
+    { "id": "biryani", "name": "Biryani", "icon": "rice_bowl" },
+    { "id": "bbq", "name": "BBQ & Karahi", "icon": "local_fire_department" },
+    { "id": "burgers", "name": "Burgers & Rolls", "icon": "lunch_dining" },
+    { "id": "drinks", "name": "Drinks", "icon": "local_cafe" },
+    { "id": "desserts", "name": "Desserts", "icon": "icecream" }
+  ],
+  "items": [
+    {
+      "id": "bi1",
+      "name": "Karachi Chicken Biryani",
+      "categoryId": "biryani",
+      "description": "Fragrant basmati rice layered with spicy marinated chicken, saffron, crispy fried onions, and fresh mint. Served hot with raita.",
+      "price": 450,
+      "rating": 4.9,
+      "reviews": 412,
+      "prepMinutes": 15,
+      "calories": 650,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80",
+      "accentColor": "E65100",
+      "sizes": [
+        { "id": "single", "name": "Single Plate", "priceDelta": 0 },
+        { "id": "full", "name": "Full Plate", "priceDelta": 250 },
+        { "id": "family", "name": "Family Box (4)", "priceDelta": 1150 }
+      ],
+      "addOns": [
+        { "id": "raita", "name": "Zeera Raita", "price": 60 },
+        { "id": "salad", "name": "Fresh Kachumber Salad", "price": 80 },
+        { "id": "shami", "name": "Beef Shami Kabab", "price": 120 }
+      ]
+    },
+    {
+      "id": "bi2",
+      "name": "Beef Pulao Special",
+      "categoryId": "biryani",
+      "description": "Slow-cooked aromatic yakhni pulao with tender beef chunks, whole spices, and golden caramelized onions.",
+      "price": 550,
+      "rating": 4.7,
+      "reviews": 198,
+      "prepMinutes": 15,
+      "calories": 690,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&q=80",
+      "accentColor": "8D6E63",
+      "sizes": [
+        { "id": "single", "name": "Single Plate", "priceDelta": 0 },
+        { "id": "full", "name": "Full Plate", "priceDelta": 300 }
+      ],
+      "addOns": [
+        { "id": "raita", "name": "Mint Raita", "price": 60 },
+        { "id": "egg", "name": "Boiled Egg", "price": 70 }
+      ]
+    },
+    {
+      "id": "bbq1",
+      "name": "Chicken Tikka Karahi",
+      "categoryId": "bbq",
+      "description": "Char-grilled chicken simmered in a sizzling wok with fresh tomatoes, green chilies, ginger, and crushed black pepper.",
+      "price": 1150,
+      "rating": 4.9,
+      "reviews": 326,
+      "prepMinutes": 25,
+      "calories": 820,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80",
+      "accentColor": "C62828",
+      "sizes": [
+        { "id": "half", "name": "Half Karahi", "priceDelta": 0 },
+        { "id": "full", "name": "Full Karahi", "priceDelta": 950 }
+      ],
+      "addOns": [
+        { "id": "naan", "name": "Garlic Naan", "price": 120 },
+        { "id": "roti", "name": "Tandoori Roti", "price": 40 },
+        { "id": "raita", "name": "Mint Raita", "price": 60 }
+      ]
+    },
+    {
+      "id": "bbq2",
+      "name": "Beef Seekh Kabab (4 Pcs)",
+      "categoryId": "bbq",
+      "description": "Juicy hand-minced beef skewers seasoned with coriander, cumin, and green chilies, grilled over hot charcoal.",
+      "price": 680,
+      "rating": 4.8,
+      "reviews": 244,
+      "prepMinutes": 18,
+      "calories": 540,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80",
+      "accentColor": "BF360C",
+      "sizes": [
+        { "id": "4pcs", "name": "4 Pieces", "priceDelta": 0 },
+        { "id": "8pcs", "name": "8 Pieces", "priceDelta": 620 }
+      ],
+      "addOns": [
+        { "id": "chutney", "name": "Imli & Mint Chutney", "price": 50 },
+        { "id": "naan", "name": "Roghni Naan", "price": 100 }
+      ]
+    },
+    {
+      "id": "bbq3",
+      "name": "Chicken Malai Boti",
+      "categoryId": "bbq",
+      "description": "Melt-in-your-mouth boneless chicken cubes marinated in fresh cream, cheese, garlic, and mild white pepper.",
+      "price": 790,
+      "rating": 4.8,
+      "reviews": 175,
+      "prepMinutes": 20,
+      "calories": 590,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80",
+      "accentColor": "F9A825",
+      "sizes": [
+        { "id": "regular", "name": "Regular Plate", "priceDelta": 0 },
+        { "id": "platter", "name": "Sharing Platter", "priceDelta": 650 }
+      ],
+      "addOns": [
+        { "id": "paratha", "name": "Puri Paratha", "price": 110 },
+        { "id": "sauce", "name": "Garlic Mayo Dip", "price": 70 }
+      ]
+    },
+    {
+      "id": "br1",
+      "name": "Mighty Zinger Burger",
+      "categoryId": "burgers",
+      "description": "Extra-crispy spiced chicken fillet with melted cheddar, crisp iceberg lettuce, and signature garlic mayo in a toasted bun.",
+      "price": 590,
+      "rating": 4.8,
+      "reviews": 389,
+      "prepMinutes": 14,
+      "calories": 640,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80",
+      "accentColor": "EF6C00",
+      "sizes": [
+        { "id": "single", "name": "Single", "priceDelta": 0 },
+        { "id": "double", "name": "Double Crunch", "priceDelta": 260 },
+        { "id": "meal", "name": "Meal (Fries + Drink)", "priceDelta": 320 }
+      ],
+      "addOns": [
+        { "id": "cheese", "name": "Extra Cheese Slice", "price": 80 },
+        { "id": "jalapeno", "name": "Jalapeños", "price": 60 },
+        { "id": "dip", "name": "Peri-Peri Dip", "price": 70 }
+      ]
+    },
+    {
+      "id": "br2",
+      "name": "Chicken Tikka Paratha Roll",
+      "categoryId": "burgers",
+      "description": "Smoky chicken tikka pieces wrapped in a flaky golden paratha with sliced onions and zesty green chutney.",
+      "price": 320,
+      "rating": 4.7,
+      "reviews": 274,
+      "prepMinutes": 10,
+      "calories": 480,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=800&q=80",
+      "accentColor": "D84315",
+      "sizes": [
+        { "id": "regular", "name": "Regular Roll", "priceDelta": 0 },
+        { "id": "jumbo", "name": "Jumbo Cheese Roll", "priceDelta": 150 }
+      ],
+      "addOns": [
+        { "id": "cheese", "name": "Melted Cheese", "price": 80 },
+        { "id": "mayo", "name": "Garlic Mayo", "price": 50 }
+      ]
+    },
+    {
+      "id": "br3",
+      "name": "Masala Loaded Fries",
+      "categoryId": "burgers",
+      "description": "Hot crispy fries tossed in chatpata masala, topped with warm cheese sauce, jalapeños, and smoky chicken bites.",
+      "price": 420,
+      "rating": 4.6,
+      "reviews": 162,
+      "prepMinutes": 10,
+      "calories": 450,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=80",
+      "accentColor": "F57C00",
+      "sizes": [
+        { "id": "regular", "name": "Regular", "priceDelta": 0 },
+        { "id": "large", "name": "Share Box", "priceDelta": 250 }
+      ],
+      "addOns": [
+        { "id": "sauce", "name": "Extra Cheese Sauce", "price": 80 }
+      ]
+    },
+    {
+      "id": "d1",
+      "name": "Fresh Mint Margarita",
+      "categoryId": "drinks",
+      "description": "Chilled blend of fresh garden mint leaves, tangy lime juice, black salt, and sparkling soda over crushed ice.",
+      "price": 220,
+      "rating": 4.8,
+      "reviews": 218,
+      "prepMinutes": 5,
+      "calories": 110,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&q=80",
+      "accentColor": "2E7D32",
+      "sizes": [
+        { "id": "regular", "name": "Regular Glass", "priceDelta": 0 },
+        { "id": "large", "name": "Large Glass", "priceDelta": 90 }
+      ],
+      "addOns": [
+        { "id": "lemon", "name": "Extra Lime Shot", "price": 30 }
+      ]
+    },
+    {
+      "id": "d2",
+      "name": "Kashmiri Pink Chai",
+      "categoryId": "drinks",
+      "description": "Rich velvety pink tea brewed with green cardamom, slow-simmered milk, and topped with crushed pistachios and almonds.",
+      "price": 250,
+      "rating": 4.9,
+      "reviews": 184,
+      "prepMinutes": 6,
+      "calories": 190,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=800&q=80",
+      "accentColor": "AD1457",
+      "sizes": [
+        { "id": "cup", "name": "Single Cup", "priceDelta": 0 },
+        { "id": "pot", "name": "Family Pot (4 Cups)", "priceDelta": 550 }
+      ],
+      "addOns": [
+        { "id": "nuts", "name": "Extra Pistachio & Almond", "price": 80 }
+      ]
+    },
+    {
+      "id": "ds1",
+      "name": "Hot Gulab Jamun (3 Pcs)",
+      "categoryId": "desserts",
+      "description": "Soft golden khoya dumplings soaked in warm cardamom and rosewater sugar syrup, garnished with chopped pistachios.",
+      "price": 280,
+      "rating": 4.9,
+      "reviews": 291,
+      "prepMinutes": 5,
+      "calories": 380,
+      "isPopular": true,
+      "imageUrl": "https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?w=800&q=80",
+      "accentColor": "6D4C41",
+      "sizes": [
+        { "id": "3pcs", "name": "3 Pieces", "priceDelta": 0 },
+        { "id": "6pcs", "name": "6 Pieces Box", "priceDelta": 240 }
+      ],
+      "addOns": [
+        { "id": "rabri", "name": "Warm Rabri Topping", "price": 120 },
+        { "id": "icecream", "name": "Vanilla Scoop", "price": 130 }
+      ]
+    },
+    {
+      "id": "ds2",
+      "name": "Shahi Kheer Bowl",
+      "categoryId": "desserts",
+      "description": "Traditional slow-cooked rice pudding infused with saffron, cardamom, condensed milk, and roasted nuts.",
+      "price": 300,
+      "rating": 4.7,
+      "reviews": 143,
+      "prepMinutes": 5,
+      "calories": 340,
+      "isPopular": false,
+      "imageUrl": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80",
+      "accentColor": "F9A825",
+      "sizes": [
+        { "id": "bowl", "name": "Single Bowl", "priceDelta": 0 },
+        { "id": "family", "name": "Family Bowl", "priceDelta": 500 }
+      ],
+      "addOns": [
+        { "id": "nuts", "name": "Extra Dry Fruits", "price": 100 }
+      ]
+    }
+  ]
+}

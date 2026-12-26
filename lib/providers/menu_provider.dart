@@ -2,10 +2,16 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/menu_item.dart';
 
+// MenuProvider loads menu items from menu.json and manages search,
+// category filter, and saved favourites.
 class MenuProvider extends ChangeNotifier {
+  // Key name used to save favourite item IDs on the phone.
+  static const String _favPrefKey = 'saved_favourites';
+
   List<MenuCategory> _categories = [];
   List<MenuItem> _items = [];
   final Set<String> _favouriteIds = {};
@@ -52,13 +58,25 @@ class MenuProvider extends ChangeNotifier {
 
   bool isFavourite(String id) => _favouriteIds.contains(id);
 
-  void toggleFavourite(String id) {
+  // Add or remove an item from favourites and save to the phone.
+  Future<void> toggleFavourite(String id) async {
     if (_favouriteIds.contains(id)) {
       _favouriteIds.remove(id);
     } else {
       _favouriteIds.add(id);
     }
     notifyListeners();
+
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setStringList(_favPrefKey, _favouriteIds.toList());
+  }
+
+  // Load saved favourite IDs from the phone.
+  Future<void> _loadFavourites() async {
+    final prefs = await SharedPreferences.getInstance();
+    final savedList = prefs.getStringList(_favPrefKey) ?? [];
+    _favouriteIds.clear();
+    _favouriteIds.addAll(savedList);
   }
 
   void selectCategory(String categoryId) {
@@ -95,6 +113,9 @@ class MenuProvider extends ChangeNotifier {
       _items = (decoded['items'] as List<dynamic>)
           .map((e) => MenuItem.fromJson(e as Map<String, dynamic>))
           .toList();
+
+      // Load saved favourites right after menu loads.
+      await _loadFavourites();
     } catch (e) {
       _errorMessage = 'Failed to load menu data: $e';
     } finally {
